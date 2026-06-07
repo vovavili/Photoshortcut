@@ -1,0 +1,12 @@
+*.iml
+.gradle
+/.idea
+/local.properties
+.DS_Store
+/build
+/app/build
+/app/.jqwik-database
+/captures
+.externalNativeBuild
+.cxx
+local.properties

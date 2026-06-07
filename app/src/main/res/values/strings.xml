@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Photo shortcut</string>
+    <string name="widget_description">Open a selected photo from the home screen</string>
+    <string name="widget_select_photo">Select photo</string>
+    <string name="widget_reselect_photo">Reselect photo</string>
+    <string name="widget_open_photo">Open photo</string>
+    <string name="widget_photo_content_description">Photo shortcut</string>
+    <string name="configure_title">Choose a photo</string>
+    <string name="configure_message">Pick one image for this home screen shortcut.</string>
+    <string name="configure_choose_button">Choose photo</string>
+    <string name="reconfigure_title">Photo shortcut</string>
+    <string name="reconfigure_message">Replace the image or adjust the visible highlight.</string>
+    <string name="replace_image">Replace image</string>
+    <string name="adjust_highlight">Adjust highlight</string>
+    <string name="configuration_save_failed">Could not save this widget.</string>
+    <string name="image_picker_unavailable">No image picker is available.</string>
+    <string name="image_open_unavailable">No app can open this image.</string>
+    <string name="image_access_lost">Photo access was lost. Choose the photo again.</string>
+    <string name="highlight_title">Select highlight</string>
+    <string name="highlight_load_failed">Could not load this image.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+</resources>
